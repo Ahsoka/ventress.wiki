@@ -1,1 +1,1 @@
-Welcome to the Ventress wiki! This project is named after Asajj Ventress, initially a Jedi Padawan, and former appreciate of Count Dooku. She dual wielded two curved lightsabers.
+Welcome to the Ventress wiki! This project is named after Asajj Ventress, initially a Jedi Padawan, and former apprentice of Count Dooku. She dual wielded two curved lightsabers.
