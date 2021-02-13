@@ -16,7 +16,7 @@ However, upon closer inspection of the HTML of the Surviv.io web page it become 
 The reason this was an issue is because when making a `GET` request (the way in which I would be using to get access the data) only the initial HTML provided in the content of the `GET` request.  The previously mentioned JavaScript does not run and the HTML created by this JavaScript is never created.
 
 ## Reverse Engineering (part of) the Surviv.io API
-Even though my initial attempt did not work it would open the door to much better approach: accessing the data directly from the Surviv.io API.  After analyzing the Surviv.io traffic using ChromeDev Tools I discovered an interesting `POST` request that being made to this URL `https://surviv.io/api/user_stats`.  Sure enough this `POST` request was the source of the data that was being fed into the JavaScript and creating the HTML that was not appearing the `GET` request mentioned in the previous section.
+Even though my initial attempt did not work it would open the door to much better approach: accessing the data directly from the Surviv.io API.  After analyzing the Surviv.io traffic using ChromeDev Tools I discovered an interesting `POST` request being made to this URL `https://surviv.io/api/user_stats`.  Sure enough this `POST` request was the source of the data that was being fed into the JavaScript and creating the HTML that was not appearing the `GET` request mentioned in the previous section.
 
 ## Detailed Information on `https://surviv.io/api/user_stats`
 As mentioned previously the request method must be a `POST` request.
