@@ -80,7 +80,7 @@ In most other cases the response can be expected to be the following:
   * `winPct`: [decimal as string] Percentage of games this players wins in this mode
   * `mostKills`: [integer] Most kills this player has gotten in this mode (in a single round)
   * `mostDamage`: [integer] Most amount of damage this player has dealt in this mode (in a single round)
-  * `kpg`: [decimal as string] Kills per game this player gets in this mode
+  * `kpg`: [decimal as string] Average kills per game this player gets in this mode
   * `avgDamage` [integer] Average amount of damage this player deals per game
   * `avgTimeAlive`: [integer] Average number of seconds this player is alive per game
 
