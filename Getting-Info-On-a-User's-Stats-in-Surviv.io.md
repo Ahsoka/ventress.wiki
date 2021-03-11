@@ -68,7 +68,7 @@ In most other cases the response can be expected to be the following:
 * `kills`: [integer] Number of kills this player has
 * `games`: [integer] Number of games this player has played
 * `kpg`: [decimal as string] Kills per game of this player
-* `modes`: [array] Array of another JSON objects with data about statistics broken down by different modes (modes in this context refers to **solo**, **duos**, and **squads**)
+* `modes`: [array] Array of JSON objects with data about statistics broken down by different modes (modes in this context refers to **solo**, **duos**, and **squads**)
 
   Each element of the array can be expect to have the following structure:
   * `teamMode`: [integer] Which mode this data corresponds to
